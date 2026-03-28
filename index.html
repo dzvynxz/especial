@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Homenagem | Amor e C�digo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <section class="hero reveal">
+      <div class="hero-content">
+        <p class="tagline">/ * homenagem simples, com afeto real * /</p>
+        <h1>Sabrina Lino, seu sorriso e seu cabelo fazem qualquer dia melhor.</h1>
+        <p>Entre códigos e projetos, seu jeito leve e o brilho do seu cabelo mostram que a tecnologia também pode ser cheia de cuidado e verdade.</p>
+      </div>
+    </section>
+
+    <section class="verses">
+      <article class="verse-card reveal">
+        <div class="verse-header">
+          <h2>Formosa sem defeitos</h2>
+          <span>Cântico dos Cânticos 4:7</span>
+        </div>
+        <div class="photo-frame">
+          <div class="photo-box">
+            <img src="foto1.jpg" alt="Sorriso suave" loading="lazy" />
+          </div>
+          <div>
+            <p class="photo-label">Foto - abril digital</p>
+            <p class="verse-text">"Tu és toda formosa, querida minha, e em ti não há defeito."</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="verse-card reveal">
+        <div class="verse-header">
+          <h2>Exemplar entre todas</h2>
+          <span>Provérbios 31:29</span>
+        </div>
+        <div class="photo-frame">
+          <div class="photo-box">
+            <img src="foto2.jpg" alt="Elegância em código" loading="lazy" />
+          </div>
+          <div>
+            <p class="photo-label">Foto - código elegante</p>
+            <p class="verse-text">"Muitas mulheres são exemplares, mas você a todas supera."</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="verse-card reveal">
+        <div class="verse-header">
+          <h2>Selo no coração</h2>
+          <span>Cântico dos Cânticos 8:6</span>
+        </div>
+        <div class="photo-frame">
+          <div class="photo-box">
+            <img src="foto3.jpg" alt="Selo de amor" loading="lazy" />
+          </div>
+          <div>
+            <p class="photo-label">Foto - selo de amor</p>
+            <p class="verse-text">"Põe-me como selo sobre o teu coração... porque o amor é forte."</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="verse-card reveal">
+        <div class="verse-header">
+          <h2>Beleza sábia</h2>
+          <span>Eclesiastes 8:1</span>
+        </div>
+        <div class="photo-frame">
+          <div class="photo-box">
+            <img src="foto4.jpg" alt="Reflexo gentil" loading="lazy" />
+          </div>
+          <div>
+            <p class="photo-label">Foto - reflexo gentil</p>
+            <p class="verse-text">"A beleza de um coração sábio reflete em um rosto radiante."</p>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <footer class="reveal">
+      <div class="footer-copy">
+        <p>Que cada verso seja um lembrete de como seu jeito é unico e seus olhos me encantam.</p>
+      </div>
+      <div class="footer-code">
+<code>console.log("Admiração infinita");
+// loop eterno de carinho
+</code>
+      </div>
+      <div class="terminal-tag">&lt;terminal&gt;</div>
+    </footer>
+  </div>
+
+  <script>
+    const revealElements = document.querySelectorAll('.reveal');
+    const options = {
+      threshold: 0.15,
+      rootMargin: '0px 0px -40px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('reveal-visible');
+        observer.unobserve(entry.target);
+      });
+    }, options);
+
+    revealElements.forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
